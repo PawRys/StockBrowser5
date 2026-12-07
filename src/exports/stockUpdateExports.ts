@@ -348,7 +348,7 @@ function setInventoryCubicSum(item: Plywood) {
 }
 
 export function setInventoryStatus(item: Plywood) {
-  const threshold = 0.62
+  const threshold = 1
   const quantityTotalPcs = calcQuant(item.size, item.quantityCubicTotal, 'm3', 'szt')
   const inventorySumPcs = calcQuant(item.size, item.inventoryCubicSum, 'm3', 'szt')
   const diff = inventorySumPcs - quantityTotalPcs
